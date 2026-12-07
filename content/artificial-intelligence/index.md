@@ -1,18 +1,25 @@
 ---
 title: Artificial Intelligence
+date: '2026-12-07'
+description: Explore how computers learn from data, generate content, and support
+  human decisions. Consider the benefits, limitations, and responsible use of AI.
 ---
-Welcome to the Artificial Intelligence section of my knowledge base. This section covers important AI concepts, how the technology works, and how it is used in everyday life.
+
+Explore how computers learn from data, generate content, and support human decisions. Consider the benefits, limitations, and responsible use of AI.
 
 ## Topics
 
-1. [[machine-learning|Machine Learning]]
-2. [[generative-ai|Generative AI]]
-3. [[neural-networks|Neural Networks]]
-4. [[ai-tools|AI Tools]]
-5. [[ai-ethics|AI Ethics]]
+- **[[artificial-intelligence/machine-learning|Machine Learning]]** — Learn how models identify patterns from data and how their performance is evaluated.
+- **[[artificial-intelligence/neural-networks|Neural Networks]]** — Understand network layers, training, applications, and evaluation.
+- **[[artificial-intelligence/generative-ai|Generative AI]]** — Explore content-generating models, their uses, and their limitations.
+- **[[artificial-intelligence/ai-tools|AI Tools]]** — Explore useful AI applications and evaluate their results before relying on them.
+- **[[artificial-intelligence/ai-ethics|AI Ethics]]** — Investigate bias, privacy, accuracy, and accountability in responsible AI use.
 
-## About This Section
+## Related Categories
 
-These pages explain different areas of artificial intelligence, including how computers learn from data, how AI generates content, and the importance of using AI responsibly.
+Artificial intelligence relies on [[programming/index|Programming]] for algorithms, data processing, and intelligent applications. It also connects with [[cybersecurity/index|Cybersecurity]] through privacy and risk management.
 
-Each topic connects to other related concepts to make the information easier to explore and understand.
+## Navigation
+
+- [Home](../index.md)
+- [[references|References]]

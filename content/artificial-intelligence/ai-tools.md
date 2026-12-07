@@ -1,6 +1,15 @@
+---
+title: AI Tools
+date: '2026-12-07'
+description: Explore useful AI applications and evaluate their results before relying
+  on them.
+---
+
+*Category: [[artificial-intelligence/index|Artificial Intelligence]]*
+
 ## What Are AI Tools?
 
-AI tools are applications based on artificial intelligence technology that help users accomplish various tasks. They can be used for writing, coding, researching information, and making images. Many AI tools apply [[machine-learning|Machine Learning]] to find patterns and generate useful results depending on the user’s request.
+AI tools are applications based on artificial intelligence technology that help users accomplish various tasks. They can be used for writing, coding, researching information, and making images. Many AI tools apply [[artificial-intelligence/machine-learning|Machine Learning]] to find patterns and generate useful results depending on the user’s request.
 
 The popularity of AI tools grows because they allow users to simplify their daily routine and increase productivity.
 
@@ -10,7 +19,7 @@ There are many AI tools that are used by people for various purposes.
 
 ### ChatGPT
 
-ChatGPT is a chatbot that uses [[generative-ai|Generative AI]] to answer various user questions and provide explanations about the requested topic.
+ChatGPT is a chatbot that uses [[artificial-intelligence/generative-ai|Generative AI]] to answer various user questions and provide explanations about the requested topic.
 
 ### GitHub Copilot
 
@@ -32,4 +41,28 @@ Among the advantages of AI tools, there is an ability to save time and increase 
 
 The drawback of AI tools lies in the fact that the information provided by them might be inaccurate. Therefore, users should verify any important information before using it.
 
-All these issues are related to [[ai-ethics|AI Ethics]].
+All these issues are related to [[artificial-intelligence/ai-ethics|AI Ethics]].
+
+## Choosing the Right Tool
+
+| Task | Possible approach | What to check |
+|---|---|---|
+| Understand a coding error | Request an explanation | Test the suggested fix |
+| Summarize notes | Request a concise summary | Compare it against the original |
+| Brainstorm a design | Generate alternatives | Evaluate accessibility and user needs |
+
+Avoid providing unnecessary personal data, credentials, or private project information to external tools. When a tool produces an answer, evaluate the result using reliable sources and your own knowledge. For coursework, follow the instructor's rules about AI assistance.
+
+This workflow is useful in [[software-tools/visual-studio-code|Visual Studio Code]] and [[career-development/technical-skills|Technical Skills]], where the goal is to build understanding rather than simply producing a result.
+
+## Related Topics
+
+- [[artificial-intelligence/generative-ai|Generative AI]]
+- [[cybersecurity/cybersecurity-fundamentals|Cybersecurity Fundamentals]]
+
+## Sources
+
+- [NIST. AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+- [Autio, C., et al. (2024). Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile. NIST AI 600-1](https://doi.org/10.6028/NIST.AI.600-1)
+
+See the [[references|References]] page for the full source index.

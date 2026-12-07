@@ -1,4 +1,7 @@
-# Assignment 02: Analyzing an Organizing System
+---
+title: 'Assignment 02: Analyzing an Organizing System'
+date: '2026-12-07'
+---
 
 **Selected website:** [Liquipedia Rocket League](https://liquipedia.net/rocketleague/Main_Page)
 
@@ -29,3 +32,14 @@ This approach is effective because users have different information needs. A cas
 Relationships are represented through internal hyperlinks, categories, roster tables, and tournament brackets. For example, a player's name on a team roster links to the player's individual profile. Tournament results connect teams to specific competitions, while brackets represent relationships between matches and show how winners advance.
 
 These connections allow users to move between related resources without repeatedly searching for information. Categories also group resources with shared characteristics, while references connect claims to external sources. Together, these relationships make Liquipedia more than a collection of individual articles. They create a connected knowledge base that supports exploration, research, and a deeper understanding of competitive Rocket League.
+
+## Related Topics
+
+- [[software-tools/obsidian|Obsidian]]
+- [Home](index.md)
+
+## Sources
+
+- [Liquipedia. Rocket League Main Page](https://liquipedia.net/rocketleague/Main_Page)
+
+See the [[references|References]] page for the full source index.
